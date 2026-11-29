@@ -95,3 +95,12 @@ footer a { color:var(--muted); text-decoration:none; margin-right:18px; }
 .doc h2 { font-size:26px; margin-top:38px; }
 .doc p, .doc li { color:var(--muted); }
 .small { font-size:14px; }
+
+/* Notify form */
+.notify { display:flex; gap:10px; max-width:520px; margin:0 auto; }
+.notify input[type=email] { flex:1; min-width:0; padding:16px 18px; border-radius:14px; border:1px solid var(--line); background:var(--surface2); color:var(--bone); font-size:17px; }
+.notify input[type=email]:focus { outline:2px solid var(--blaze); outline-offset:1px; }
+.notify .btn { border:0; cursor:pointer; font-size:16px; white-space:nowrap; }
+.notify .btn:disabled { opacity:.7; cursor:wait; }
+.sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+@media (max-width:520px){ .notify{ flex-direction:column; } }
